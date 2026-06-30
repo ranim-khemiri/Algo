@@ -1,0 +1,28 @@
+ALGORITHM length
+VAR
+    nbchar : INTEGER := 0
+    nbVoyelle : INTEGER := 0
+    i : INTEGER := 0
+    sentence : STRING
+
+BEGIN
+    Read(sentence)
+
+    WHILE (sentence[i] <> '.') DO
+        nbchar := nbchar + 1
+
+       IF (LowerCase(sentence[i]) = 'a' OR
+    LowerCase(sentence[i]) = 'e' OR
+    LowerCase(sentence[i]) = 'i' OR
+    LowerCase(sentence[i]) = 'o' OR
+    LowerCase(sentence[i]) = 'u' OR
+    LowerCase(sentence[i]) = 'y') THEN
+    nbVoyelle := nbVoyelle + 1;
+END_IF
+
+        i := i + 1
+    END_WHILE
+
+    Write(nbchar)
+    Write(nbVoyelle)
+END

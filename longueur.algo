@@ -1,0 +1,14 @@
+ALGORITHM length
+VAR
+    nbchar:INTEGER;
+    i:INTEGER:=0;
+    sentence:STRING;
+
+BEGIN
+
+   Read("write a sentence please");
+   WHILE (sentence[i]<>'.') DO
+    nbchar:=nbchar+1;
+    i=i+1;
+   END_WHILE
+END
